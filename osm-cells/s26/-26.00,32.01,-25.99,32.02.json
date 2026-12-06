@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":-26,"west":32.01,"north":-25.99,"east":32.02},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6476185038",-25.99104,32.01328,"Centro de Saude de Namaacha","amenity/clinic"],["way/353805985",-25.99008,32.01465,"","amenity/school"]]}
