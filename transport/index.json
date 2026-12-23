@@ -1,0 +1,36 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "MZ",
+  "name": "Mozambique"
+ },
+ "at": "2026-12-23T13:07:16Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 4698,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 4698,
+   "bytes": 789730,
+   "south": -26.8501,
+   "north": -9.494
+  }
+ ],
+ "bytes": 789730,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 349,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 349,
+    "bytes": 388807
+   }
+  ],
+  "bytes": 388807,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}

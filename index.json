@@ -4,54 +4,63 @@
   "iso": "MZ",
   "name": "Mozambique"
  },
- "at": "2026-12-06T23:21:00Z",
+ "at": "2026-12-23T13:07:16Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 31164,
+ "count": 31173,
  "parts": [
   {
    "file": "places/part-0001.json",
-   "count": 12534,
-   "bytes": 899801,
+   "count": 12533,
+   "bytes": 899802,
    "south": -26.9692,
-   "north": -25.8419
+   "north": -25.8418
   },
   {
    "file": "places/part-0002.json",
    "count": 12694,
-   "bytes": 899789,
+   "bytes": 899802,
    "south": -25.8419,
-   "north": -16.3687
+   "north": -16.3813
   },
   {
    "file": "places/part-0003.json",
-   "count": 5936,
-   "bytes": 418051,
-   "south": -16.3687,
+   "count": 5946,
+   "bytes": 418718,
+   "south": -16.3803,
    "north": -9.494
   }
  ],
- "bytes": 2217641,
+ "bytes": 2218322,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
   "count": 2644,
   "parts": [
    {
     "file": "cities/part-0001.json",
     "count": 2644,
-    "bytes": 177066,
+    "bytes": 177070,
     "south": -26.8731,
     "north": -10.596
    }
   ],
-  "bytes": 177066,
-  "row": "[id, lat, lon, name, kind]",
-  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+  "bytes": 177070
+ },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-23T13:07:16Z",
+  "count": 4698,
+  "routes": 349,
+  "parts": 1,
+  "routeParts": 1,
+  "index": "transport/index.json"
  },
  "repository": "civic-perks-osm-mz",
  "repositoryOf": 1,
  "repositoryIndex": 1,
- "cells": 6057
+ "cells": 6053
 }
